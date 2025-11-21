@@ -1,0 +1,87 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+
+/* This is all you. */
+@layer components{
+    .body-container{
+        @apply w-full max-w-screen-sm md:max-w-screen-md lg:max-w-screen-lg xl:max-w-screen-xl 2xl:max-w-screen-xl px-4;
+    }
+
+    .bard h1, .bard-large h1{
+        @apply text-3xl text-nile-blue-800;
+    }
+
+    .bard h2, .bard-large h2{
+        @apply text-2xl text-nile-blue-800;
+    }
+
+    .bard h3, .bard-large h3{
+        @apply text-xl text-nile-blue-800;
+    }
+
+    .bard, .bard-large{
+        @apply flex flex-col gap-4
+    }
+
+    .bard-large p{
+        @apply text-lg text-black/70 dark:text-white/75 leading-normal;
+    }
+
+    .bard p{
+        @apply text-base text-black/70 dark:text-white/75 leading-normal;
+    }
+
+    .bard a, .bard-large a{
+        @apply font-semibold text-jade-500 dark:text-jade-200 hover:underline;
+    }
+
+    .bard ol, .bard-large ol{
+        @apply list-inside list-decimal;
+    }
+
+    .bard ul, .bard-large ul{
+        @apply list-inside list-disc;
+    }
+
+    .bard li, .bard-large li{
+        @apply text-black/70 dark:text-white/75 leading-normal;
+    }
+
+    .bard li{
+        @apply text-base;
+    }
+
+    .bard > img, .bard-large > img{
+        @apply w-full rounded-xl;
+    }
+
+    .nav-rounded .btn{
+        @apply !rounded-full;
+    }
+
+    .btn{
+        @apply h-10 flex gap-2 items-center px-5 rounded-md text-base leading-none w-fit font-semibold;
+    }
+
+    .btn-primary{
+        @apply bg-gradient-to-r from-[#2D79B8] to-[#143652] text-white hover:shadow-lg duration-150 hover:brightness-110;
+    }
+
+    .btn-outline{
+        @apply bg-black/5 text-white backdrop-blur-lg hover:bg-black/15 hover:shadow-lg duration-150 dark:text-black;
+    }
+
+    .btn-outline img{
+        @apply dark:invert;
+    }
+
+    .field input{
+        @apply h-10 w-full bg-white rounded-md border border-black/15 text-base leading-none p-3
+    }
+
+    .field textarea{
+        @apply w-full bg-white rounded-md border border-black/15 text-base leading-none p-3
+    }
+}
